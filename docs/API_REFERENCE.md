@@ -1,6 +1,6 @@
-# Chronovex API reference
+## Public API
 
-The primary public API consists of four namespaced functions declared under `include/chronovex/timing/`. For every API, `tests/test_audit.c` provides direct enabled boundary and deterministic differential tests. The current working tree also checks the old v0.1 source-compatible headers. Historical hardware evidence and current host evidence are distinguished in [TESTING.md](TESTING.md) and [PERFORMANCE.md](PERFORMANCE.md).
+Chronovex provides four public C99 timing functions. Each entry below gives its input domain, output behavior, and relevant failure or arithmetic limits. The declarations in the public headers are authoritative. All four functions have direct automated tests in tests/test_audit.c.
 
 ## `chronovex_anim_duration_scale_u32`
 

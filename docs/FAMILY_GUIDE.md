@@ -28,4 +28,4 @@ Only `chronovex_motion_duration_u32` supports modular wrap arithmetic. Chronovex
 
 All APIs use caller-owned values and pointers. Production implementations do not allocate memory or depend on an operating system.
 
-A previous build passed targeted expected-value checks for all four APIs on an ESP32-S3 at 240 MHz. That result is historical and does not represent the current namespaced source revision; it also does not make absolute timestamp operations wrap-safe. See [TESTING.md](TESTING.md) and [PERFORMANCE.md](PERFORMANCE.md) for the evidence and limits.
+Current-source ESP32-S3 API validation is HW NOT VERIFIED. This modular elapsed-time operation is not a general absolute-deadline comparison. See [Testing](TESTING.md) and [Performance](PERFORMANCE.md) for validation scope.

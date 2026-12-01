@@ -61,7 +61,7 @@ install(FILES
 
 if(CHRONOVEX_BUILD_TESTS)
     enable_testing()
-    foreach(test_name IN ITEMS test_basic test_implementation test_audit test_compat)
+    foreach(test_name IN ITEMS test_basic test_implementation test_audit test_public_api)
         add_executable(chronovex_${test_name} tests/${test_name}.c)
         target_link_libraries(chronovex_${test_name} PRIVATE Chronovex::Chronovex)
         set_target_properties(chronovex_${test_name} PROPERTIES

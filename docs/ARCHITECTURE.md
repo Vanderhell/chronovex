@@ -17,7 +17,7 @@ The timer-counter module uses modular arithmetic. Absolute deadline modules use 
 
 `Chronovex::Chronovex` is the exported CMake target. Production source files are listed explicitly in CMake and can also be compiled individually for selective integration. Test programs and examples are optional and do not build by default when Chronovex is consumed as a dependency.
 
-Headers expose the project-specific API and C++ linkage guards. Forwarding headers preserve source compatibility for the v0.1 include paths and names; the compatibility layer maps to the new API and does not emit duplicate legacy linker symbols. See the README and changelog before migrating prebuilt consumers.
+Public headers expose the Chronovex API and C++ linkage guards. Each header is self-contained and declares the operation-specific input and output types.
 
 ## Runtime properties
 

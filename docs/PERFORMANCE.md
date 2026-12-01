@@ -2,7 +2,7 @@
 
 ## Historical ESP32-S3 measurement
 
-The following measurements come from a targeted earlier build of the four Chronovex algorithms. The 2026-11-24 namespace/CMake update renamed API symbols and source paths without changing the arithmetic bodies, but this revision has not been rebuilt and benchmarked on an ESP32-S3. Treat every value below as historical, not a new current-revision result.
+The following measurements come from a targeted earlier build of the four Chronovex algorithms. The current source revision has not been benchmarked on an ESP32-S3. Treat every value below as a historical measurement, not a current-revision result.
 
 | Property | Recorded value |
 |---|---|
@@ -28,7 +28,7 @@ Per-call figures are workload-, compiler-, target- and methodology-specific. The
 
 ## Current revision
 
-Current host builds validate the renamed API, install target, and examples. Current ESP32-S3 cycle counts, isolated code size, static RAM and stack usage are **NOT MEASURED**. The previous targeted firmware reported all four APIs passing representative checks; current source names were not flashed. See [Testing](TESTING.md) for the hardware-evidence distinction.
+Current-source ESP32-S3 API validation is **HW NOT VERIFIED**. Current per-operation cycles, isolated code size, static RAM, and stack usage are **NOT MEASURED**. See [Testing](TESTING.md) for validation scope.
 
 ## Source-level notes
 
