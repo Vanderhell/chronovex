@@ -1,23 +1,15 @@
-# Testing and validation
+# Testing
 
-## Coverage
+## Build and run
 
-Enabled host tests directly call all four public APIs. tests/test_audit.c executes 100,000 deterministic differential cases per API and targeted boundaries, invalid inputs, timer wrap-around, rounding ties, and output-preservation checks. Reference arithmetic is implemented independently using fixed-width limb arithmetic or modulo operations as appropriate. Test checks use explicit conditions and remain active in Release.
+The library test suite is registered with CTest. A strict Release build can be configured and run with:
 
-With tests, examples, and the optional C++ header test enabled, CTest registers ten entries: four API test programs, four independent public-header compile checks, one C++98 header/link test when a C++ compiler is available, and one quick-start example.
+```sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCHRONOVEX_BUILD_TESTS=ON -DCHRONOVEX_STRICT_WARNINGS=ON
+cmake --build build --config Release --parallel
+ctest --test-dir build --config Release --output-on-failure
+```
 
-## Local host results
+Use a separate build directory for Debug builds. With a single-configuration generator, set CMAKE_BUILD_TYPE to Debug or Release at configure time. With a multi-configuration generator, select the configuration with --config for build and -C for CTest.
 
-| Toolchain | Debug | Release |
-|---|---:|---:|
-| GCC 16.1.0 | 10/10 PASS | 10/10 PASS |
-| MSVC 19.42.34444 | 10/10 PASS | 10/10 PASS |
-| Visual Studio ClangCL 19.1.5 | 10/10 PASS | 10/10 PASS |
-
-Additional local checks passed for an installed find_package C consumer and an add_subdirectory C consumer.
-
-AddressSanitizer and UndefinedBehaviorSanitizer: NOT RUN in the recorded local matrix. Current-source ESP32-S3 API validation: HW NOT VERIFIED. The historical device run exercised representative checks for all four functions, but it does not validate the current namespaced source revision or the host differential corpus.
-
-## Limits
-
-The 100,000-case differential suites are deterministic samples, not exhaustive enumeration. Hardware timing and memory bounds cannot be inferred from host test results. See PERFORMANCE.md for recorded hardware and benchmark scope.
+Test cases are maintained in the tests directory. Optional extended or compiler-specific test targets are controlled by the CMake options documented in the root CMakeLists.txt.

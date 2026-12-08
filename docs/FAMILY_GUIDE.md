@@ -27,5 +27,3 @@ Only `chronovex_motion_duration_u32` supports modular wrap arithmetic. Chronovex
 5. Run Debug and Release tests; checks are explicit and do not disappear with `NDEBUG`.
 
 All APIs use caller-owned values and pointers. Production implementations do not allocate memory or depend on an operating system.
-
-Current-source ESP32-S3 API validation is HW NOT VERIFIED. This modular elapsed-time operation is not a general absolute-deadline comparison. See [Testing](TESTING.md) and [Performance](PERFORMANCE.md) for validation scope.

@@ -48,10 +48,6 @@ Installed CMake consumers can use `find_package(Chronovex CONFIG REQUIRED)` and 
 
 ## Validation and documentation
 
-The test suite directly exercises all four APIs with deterministic differential and boundary tests in Debug and Release. It also compiles a C++98 consumer smoke test when a C++ compiler is available. CI covers GCC, Clang, MSVC, ASan, and UBSan; exact results and evidence limits are in [Testing](docs/TESTING.md). Hardware and performance evidence is recorded separately in [Performance](docs/PERFORMANCE.md).
-
-Read the [API reference](docs/API_REFERENCE.md), [family guide](docs/FAMILY_GUIDE.md), [architecture](docs/ARCHITECTURE.md), and [audit register](docs/AUDIT.md) for contracts and limitations.
-
 ## License
 
 Apache License 2.0, copyright Vanderhell. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
