@@ -4,10 +4,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "chronovex/timing/anim_duration_scale_u32.h"
-#include "chronovex/timing/motion_duration_u32.h"
-#include "chronovex/timing/time_deadline_from_now_u64.h"
-#include "chronovex/timing/time_until_deadline_i64.h"
+#include <chronovex/timing/anim_duration_scale_u32.h>
+#include <chronovex/timing/motion_duration_u32.h>
+#include <chronovex/timing/time_deadline_from_now_u64.h>
+#include <chronovex/timing/time_until_deadline_i64.h>
 
 #define CHECK(condition) do { \
     if (!(condition)) { \

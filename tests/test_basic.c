@@ -1,7 +1,7 @@
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
-#include "chronovex/timing/time_until_deadline_i64.h"
+#include <chronovex/timing/time_until_deadline_i64.h>
 #define CHECK(c) do { if (!(c)) { (void)fprintf(stderr,"FAIL %s:%d: %s\n",__FILE__,__LINE__,#c); return EXIT_FAILURE; } } while (0)
 int main(void)
 {
