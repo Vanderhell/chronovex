@@ -11,4 +11,4 @@ Measured on ESP32-S3 revision v0.2 at 240 MHz with ESP-IDF 5.5.1, Xtensa GCC 14.
 | `chronovex_time_deadline_from_now_u64` | 14 |
 | `chronovex_time_until_deadline_i64` | 13 |
 
-These are measurements of representative harness inputs, not worst-case bounds. Main-task stack was configured to 3,584 bytes with 1,964 free bytes at the observed watermark; this is a single-run observation, not a stack bound. Isolated library flash and static RAM contributions were not measured.
+These are measurements of representative harness inputs, not worst-case bounds. Main-task stack was configured to 3,584 bytes with 1,964 free bytes at the observed watermark; this is a single-run observation, not a stack bound. The ESP-IDF validation map attributes 270 bytes of linked flash sections and 0 bytes of static RAM sections to the 4 linked Chronovex production source objects. This is the source-object contribution in that validation image; it excludes runtime and test harness and is not a universal archive size.
